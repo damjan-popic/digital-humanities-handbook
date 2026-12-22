@@ -14,6 +14,7 @@ The Slovene edition contains the stable core and a growing curated set of transl
 
 - **AI** — 3
 - **Audio** — 1
+- **Audiovisual editing** — 1
 - **Automation** — 3
 - **CAT tools** — 3
 - **Corpora** — 6
@@ -46,6 +47,10 @@ The Slovene edition contains the stable core and a growing curated set of transl
 ### Audio
 
 - [How do I separate speakers with pyannote?](audio/separate-speakers-with-pyannote.md) <span class="tiny">— advanced</span>
+
+### Audiovisual editing
+
+- [How do I decide when to cut away from a speaker in an interview?](audiovisual/time-an-interview-cut.md) <span class="tiny">— intermediate</span>
 
 ### Automation
 

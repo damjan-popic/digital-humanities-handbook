@@ -17,6 +17,7 @@ Ta katalog vsebuje slovensko napisane in pregledane postopke. Ko ustrezni prevod
 ## Kategorije
 
 - **Analiza besedil** — 5
+- **Avdiovizualna montaža** — 1
 - **Kartiranje** — 3
 - **NLP** — 10
 - **Objavljanje in podatki FAIR** — 3
@@ -38,6 +39,10 @@ Ta katalog vsebuje slovensko napisane in pregledane postopke. Ko ustrezni prevod
 - [Kako primerjam frekvenco, dokumentno frekvenco in razpršenost?](text-analysis/compare-frequency-document-frequency-and-dispersion.md) <span class="tiny">— začetno</span>
 - [Kako primerjam slog s funkcijskimi besedami?](text-analysis/compare-style-with-function-words.md) <span class="tiny">— srednje</span>
 - [Kako z NMF raziščem ponavljajoče se teme?](text-analysis/explore-topics-with-nmf.md) <span class="tiny">— srednje</span>
+
+### Avdiovizualna montaža
+
+- [Kako pri montaži intervjuja izberem trenutek za rez na detajl?](audiovisual/time-an-interview-cut.md) <span class="tiny">— srednje zahtevno</span>
 
 ### Kartiranje
 
