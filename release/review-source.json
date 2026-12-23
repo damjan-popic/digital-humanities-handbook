@@ -85,7 +85,7 @@
     "docs/en/workflows/ai/audit-ai-output-against-source-documents.md": "d5f0e994b7fd7622e428219c92898b4fcbbf8494bfb513c204b36331cf38239f",
     "docs/en/workflows/ai/compare-ai-output-across-prompts-models-and-runs.md": "0fb1564f6e14747a4346fffad2004be14926ff1b77c78363f3ea2f93b3d1a08b",
     "docs/en/workflows/ai/document-and-audit-a-source-grounded-ai-analysis.md": "b7b895590e2c697a8832e367fd3866a3c9c258178941254bedee86af551b941d",
-    "docs/en/workflows/audiovisual/time-an-interview-cut.md": "32ba233ab8e3ac01401915c8fb2b1556634ce2c25d7fbc80270e72a5844a6dc3",
+    "docs/en/workflows/audiovisual/time-an-interview-cut.md": "7f16a482f44246dfea1e7b7ac676592d1c581f1e5d34f072777da824ba582a00",
     "docs/en/workflows/automation/automate-a-linguistic-workflow-with-a-makefile.md": "6c3911a0750b7d2cd6afdf40a468d5940626152e1326762f5ba261c383932d26",
     "docs/en/workflows/corpora/deduplicate-corpus-text-with-minhash.md": "c4714649f35a62b9c154eeeb37f675739657589cb334bd19c5f5991c4175c572",
     "docs/en/workflows/corpora/query-a-corpus-with-cqpweb.md": "00ba0d96cbf0496e207ee4583b3e5091e4f5a1d928e24afd11eceb9e2ab799cf",
@@ -172,7 +172,7 @@
     "docs/sl/workflows/ai/audit-ai-output-against-source-documents.md": "e06d9745c9cbbd773b3027cf9c3e699912e67094eb7ead62553256d86ab1630e",
     "docs/sl/workflows/ai/compare-ai-output-across-prompts-models-and-runs.md": "700b39121565b92284589c373589e5fa781a965d7f148c5fb6300ff27a00c216",
     "docs/sl/workflows/ai/document-and-audit-a-source-grounded-ai-analysis.md": "aaace3b6137d086067d131e6b64d6713ab1f226768885a23cf6085b32028281c",
-    "docs/sl/workflows/audiovisual/time-an-interview-cut.md": "c43714b8eab485f7962ab5c9630750ad57016ce0a64aeefb90d594a6eca942bc",
+    "docs/sl/workflows/audiovisual/time-an-interview-cut.md": "2534ac464cdcbe5395105fe810f534d7ac749518ab7cc3e299436544b8cf8884",
     "docs/sl/workflows/data-wrangling/import-and-clean-a-small-dataset-in-excel.md": "f65519c430a997ee8f8a7f74bc1c54bdb4d5fb75822e525110dccd17eb70fa84",
     "docs/sl/workflows/data-wrangling/make-repeatable-transformations-with-excel-power-query.md": "e074c3d2d8843c566c81dfa825f69eb8ecd18ea3715ce6c6f52134472fe52d64",
     "docs/sl/workflows/data-wrangling/reconcile-conflicting-metadata-without-erasing-uncertainty.md": "e006e8f9738c45100c83b33d340f5ecfb753e4fd39f2836c69bab3a3a5f62aa1",
@@ -262,6 +262,6 @@
     "teaching-data/archival-friction/validation/expected-results.json": "0da42ace11ab95bc6493507d912c24fe69f792fa016ba72715a4655381c2a494"
   },
   "snapshot_status": "development review snapshot; not a numbered edition",
-  "source_commit": "025e8e4b0941b3584e4f955368e827b726d1d1cb",
-  "source_timestamp_utc": "2026-12-23T10:39:04Z"
+  "source_commit": "593aed4d11651c8162f7a541524cf7c352e864c2",
+  "source_timestamp_utc": "2026-12-23T11:54:43Z"
 }
