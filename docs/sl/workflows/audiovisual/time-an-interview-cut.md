@@ -1,6 +1,6 @@
 ---
 title: "Kako pri montaži intervjuja izberem trenutek za rez na detajl?"
-description: "Pri montaži intervjuja premaknite rez na slikovni stezi za dvanajst sličic, zvok pa pustite na mestu. Obe različici primerjajte z izvirnim posnetkom."
+description: "Izberite mesto reza na detajl, ohranite usklajenost slike in zvoka ter zabeležite posege v posnetek intervjuja."
 category: "Avdiovizualna montaža"
 category_id: "audiovisual"
 difficulty: "srednje zahtevno"
@@ -19,9 +19,9 @@ translation_status: "Prevod, pripravljen s pomočjo UI"
 
 ## Kaj želite doseči
 
-Zmontirajte dve različici istega odlomka intervjuja. V drugi različici naj bo rez z obraza na detajl dvanajst sličic pozneje kot v prvi. Izvirni zvok in rez nazaj na obraz naj v obeh različicah ostaneta na istem mestu.
+Določite, kdaj boste med intervjujem namesto sogovornika pokazali detajl in kdaj se boste vrnili na sogovornika. Zvočni posnetek naj ostane neprekinjen. Tako lahko ob istih besedah primerjate učinek različnih rezov.
 
-Obe različici primerjajte z izvirnim posnetkom. Zaradi reza lahko gledalec kretnjo spregleda ali jo poveže z drugim delom odgovora. Kadar intervju uporabite kot vir pri raziskovanju ustne zgodovine, zapišite časovne kode odlomka in označite kadre, ki ste jih posneli posebej. Tako lahko drugi raziskovalci preverijo, kako ste posegli v gradivo.
+Zaradi reza lahko gledalec kretnjo spregleda ali jo poveže z drugim delom odgovora. Kadar intervju uporabite kot vir v raziskavi, zapišite časovne kode odlomka in navedite izvor slikovnega gradiva, ki ste ga dodali pri montaži. Tako lahko drugi raziskovalci preverijo, kako ste posegli v gradivo.
 
 ## Primerjava dveh rezov
 
@@ -34,47 +34,48 @@ Pri [03:03](https://youtu.be/sDaQF_UT1ZE?t=183) preverite, katere slikovne in zv
 
 ## Potrebujete
 
-Vajo za AGRFT izvedite v paru. Potrebujete kamero ali telefon, slušalke in program za montažo, v katerem lahko ločeno izbirate sliko in zvok. Znati morate postaviti posnetek na časovnico in se po njem premikati po posameznih sličicah. Spodnji pogovor zaigrajte ali uporabite gradivo, za katero imate dovoljenje za takšno rabo. Izvirni posnetek ohranite nedotaknjen. Posebej se dogovorite, kdo sme videti surovo gradivo in komu smete pokazati zmontirani odlomek.
+Pripravite posnetek intervjuja in gradivo, ki ga želite pokazati med sogovornikovim govorom. Uporabite lahko drug posnetek, fotografijo ali skeniran dokument. Potrebujete program za montažo, ki omogoča ločeno izbiranje slike in zvoka ter premikanje po posameznih sličicah. Pri preverjanju zvoka si lahko pomagate s slušalkami.
+
+Delajte s kopijo posnetka. Preverite, kdo sme dostopati do izvirnika in komu smete pokazati zmontirano različico. Preverite tudi, ali smete uporabiti dodatno gradivo.
 
 ## Postopek
 
-### 1. Zrežirajte kratek intervju
+<a id="1-zrezirajte-kratek-intervju"></a>
 
-Če je mogoče, oba kadra posnemite s 25 sličicami na sekundo. Pogovor z igralko ali igralcem začnite z vprašanjem »Kaj vam je najbolj ostalo v spominu ob zadnji ponovitvi?« V enem kadru, dolgem dvanajst sekund, posnemite odgovor **»To je bila naša zadnja predstava … v tej dvorani.«** Kadrirajte tako, da se dobro vidijo obraz in oči. Med premorom naj oseba v kadru pogleda navzdol proti gledališkemu listu. Po koncu odgovora pustite kamero še malo teči. Posnemite tudi nekaj sekund zvoka prostora brez govora.
+### 1. Izberite odlomek in dodatno slikovno gradivo
 
-Nato posnemite še šestsekundni detajl gledališkega lista. Kamera naj miruje. Na začetku in koncu kadra pustite po sekundo rezerve. Zabeležite, da ste detajl posneli posebej. Z njim lahko pokažete, kakšen je bil gledališki list. Iz tega posnetka pa ne morete ugotoviti, kaj je oseba med pogovorom zares videla.
+Oglejte si celotno vprašanje in odgovor. Poiščite mesto, kjer bi gledalec s pomočjo dodatnega posnetka ali slike laže sledil razlagi. Zapišite, od kod je gradivo, ter kraj in čas njegovega nastanka, če sta znana.
 
-### 2. V posnetku poiščite premor
+Če intervju še snemate, kadrirajte tako, da se poleg obraza vidijo tudi sogovornikove kretnje. Najprej posnemite celoten odgovor, nato še detajle.
 
-Najprej samo poslušajte. V kratkem prepisu označite, kdaj se konča beseda »predstava« in kdaj se začne zveza »v tej dvorani«. Zdaj si posnetek še oglejte. Ali oseba povesi pogled med obema oznakama? Če ga povesi prej ali pozneje, se ravnajte po posnetku in temu prilagodite spodnji primer. V obeh različicah ohranite besede, ki povedano omejijo na eno dvorano.
+<a id="2-v-posnetku-poiscite-premor"></a>
+
+### 2. Označite mesti obeh rezov
+
+Poslušajte odlomek in označite besedo ali premor, ob katerem želite pokazati detajl. Označite še mesto, kjer se boste vrnili na sogovornika. Oglejte si izvirni posnetek med obema oznakama. Če sogovornik s kretnjo pojasni svoje besede, prilagodite mesto reza tako, da bo gledalec kretnjo videl.
 
 ### 3. Zmontirajte dve različici z enakim zvokom
 
-V našem primeru oseba povesi pogled štiri sekunde po začetku posnetka. A in B označujeta različici intervjuja. Za sekvenco izberite 25 sličic na sekundo. Čas v preglednici beremo kot **sekunde:sličice** od začetka posameznega posnetka ali sekvence. Pri vsakem razponu desna časovna oznaka pove, od katere sličice naprej posnetka ne uporabimo več.
+Na slikovno stezo V1 postavite posnetek intervjuja, na zvočno stezo A1 pa njegov izvirni zvok. Stezo A1 zaklenite. V različici A med obema oznakama pokažite detajl brez pripadajočega zvoka. Sekvenco podvojite. V različici B premaknite prvi rez na slikovni stezi za nekaj sličic v desno. Mesto vrnitve na sogovornika naj ostane enako.
 
-| Odločitev | A · Rez ob pogledu navzdol | B · Še malo ostanemo na obrazu |
+**Če program omogoča hkratni premik obeh strani reza (roll)**, v različici A na stezi V1 sliko med oznakama nadomestite z detajlom. V različici B izberite obe strani prvega reza in ga premaknite v desno. Kader s sogovornikom se podaljša za toliko sličic, za kolikor se detajl skrajša.
+
+**Če program te možnosti nima**, pustite posnetek intervjuja na V1 v celoti. V različici A postavite detajl na stezo V2 nad intervju. V različici B detajl na začetku skrajšajte, konec pa pustite na istem mestu.
+
+Preglednica prikazuje premik za dvanajst sličic, kar pri 25 sličicah na sekundo pomeni 0,48 sekunde. Čas merimo od začetka sekvence in ga zapisujemo v obliki **sekunde:sličice**. Pri svojem gradivu upoštevajte potek pogovora in število sličic na sekundo v posnetku.
+
+| Rez na slikovni stezi | Različica A | Različica B |
 |---|---|---|
-| Rez na detajl gledališkega lista | 04:00 | 04:12 |
-| Uporabljeni del posnetka detajla | 01:00–05:00 | 01:12–05:00 |
-| Vrnitev na obraz | 08:00 | 08:00 |
-| Izvirni zvok intervjuja | 00:00–12:00 | 00:00–12:00 |
+| Rez na detajl | 04:00 | 04:12 |
+| Vrnitev na sogovornika | 08:00 | 08:00 |
 
-**Če program omogoča hkratni premik obeh strani reza (roll)**
+<a id="4-priredite-poskusno-projekcijo"></a>
 
-1. Na slikovno stezo V1 postavite neprekinjeni posnetek intervjuja, na zvočno stezo A1 pa njegov zvok. Stezo A1 zaklenite. V različici A med 04:00 in 08:00 sliko nadomestite s štirimi sekundami detajla. Prvo sekundo posnetka detajla izpustite. Njegovega zvoka ne uporabite.
-2. Sekvenco podvojite. V različici B na stezi V1 izberite **obe strani prvega reza**. Oglejte si zadnjo sličico obraza in prvo sličico gledališkega lista. Rez premaknite za dvanajst sličic v desno. Kader z obrazom se podaljša za 0,48 sekunde, detajl pa se za prav toliko skrajša.
+### 4. Primerjajte različici
 
-**Če program te možnosti nima**
+Obe različici predvajajte pri običajni hitrosti. Začnite nekaj sekund pred prvim rezom in nadaljujte še nekaj sekund po vrnitvi na sogovornika. Preverite, ali se govor ujema z gibi ustnic.
 
-V obeh različicah na V1 in A1 ohranite celoten intervju. V različici A na stezo V2 med 04:00 in 08:00 postavite detajl brez zvoka. Začnite pri 01:00 izvirnega posnetka detajla. Sekvenco podvojite. V različici B detajl na začetku skrajšajte za dvanajst sličic, konec pa pustite na istem mestu.
-
-Pri obeh postopkih večkrat predvajajte premor skupaj z nekaj besedami pred njim in po njem. Ko se vrnete na obraz, preverite, ali se govor še ujema z gibi ustnic.
-
-### 4. Priredite poskusno projekcijo
-
-Nekomu, ki izvirnega posnetka še ni videl, pokažite eno različico. Vprašajte **»Kaj se je tisti večer končalo?«** in **»Kaj ste opazili med premorom?«** Odgovor si zapišite, preden pokažete še drugo različico. Drug par naj vrstni red obrne. Odgovore primerjajte s celotno izjavo in s kretnjo na izvirnem posnetku.
-
-Ločite, kaj so gledalci videli in kaj so iz tega sklepali. Na posnetku vidimo, da oseba povesi pogled. Zakaj to stori, iz posnetka morda ni razvidno. Zveza »v tej dvorani« omejuje izjavo na eno prizorišče. Če so gledalci razumeli, da je bila to sploh zadnja predstava skupine, jim za primerjavo pokažite še celoten odgovor brez reza.
+Vsako različico primerjajte z izvirnikom. Ali je ob rezu že jasno, kako je detajl povezan s povedanim? Ali detajl zakrije pomembno kretnjo ali nakazuje povezavo, za katero v izvirniku ni opore? Če nobena različica ne olajša razumevanja odlomka, ohranite izvirni kader.
 
 ## Kako izberete ustrezen način montaže
 
@@ -84,25 +85,25 @@ Ločite, kaj so gledalci videli in kaj so iz tega sklepali. Na posnetku vidimo, 
 
 ## Rezultat
 
-Oddajte dva podnaslovljena odlomka, prepis s časovnimi oznakami in kratek montažni zapisnik. Navedite izvorne datoteke, časovne kode uporabljenih odlomkov, število sličic na sekundo in različico programa. Zapišite, na katerih stezah ste posegali v gradivo in komu smete posnetek pokazati. Eno odločitev utemeljite tako, da jo lahko preveri še kdo.
+Izbrano različico izvozite s podnapisi. Ob projektu shranite prepis s časovnimi oznakami in montažni zapisnik. Vanj vpišite izvorne datoteke, časovne kode uporabljenih odlomkov in število sličic na sekundo. Zapišite, katere steze ste spreminjali, zakaj ste izbrali to mesto reza in komu smete posnetek pokazati.
 
-> Primer iz zapisnika · B, 25 sličic na sekundo. Rez na V1 sem prestavil s 04:00 na 04:12. A1 je ostala nespremenjena. Različico B sem obdržal, ker gledalec vidi, kako oseba povesi pogled. Detajl smo posneli naknadno. Iz posnetka ni razvidno, kaj je oseba gledala.
+> Primer iz zapisnika · Različica B, 25 sličic na sekundo. Prvi rez na slikovni stezi sem prestavil s 04:00 na 04:12, da ostane kretnja vidna. Rez nazaj na sogovornika je ostal pri 08:00. V zvok nisem posegal.
 
 ## Preverite se
 
-- Preglejte sličice od 04:00 do vključno 04:11. Se različici razlikujeta samo v teh dvanajstih sličicah? Od 04:12 naprej se morata sliki ujemati.
-- Ali je mogoče s prepisom in zapisnikom v izvirniku najti celoten odgovor, vključno z omejitvijo na eno dvorano?
-- Ali podnapisi ohranijo premor in zadnje besede? Za tiste, ki slike ne vidijo, opišite še pogled in detajl.
+- Preglejte sličice med prvotnim in novim mestom reza. V primeru iz preglednice se različici razlikujeta le od 04:00 do vključno 04:11. Od 04:12 naprej se morata sliki ujemati.
+- Ali lahko s pomočjo prepisa in zapisnika v izvirniku poiščete celoten odgovor in ugotovite, od kod je dodatno slikovno gradivo?
+- Ali se podnapisi ob obeh rezih ujemajo z govorom? Za tiste, ki slike ne vidijo, opišite še bistvene vizualne podatke.
 
 ## Pogoste pasti
 
 - **Premaknete ves detajl.** Če se je premaknila tudi vrnitev na obraz, poseg razveljavite in izberite le prvi rez.
 - **Z montažo ustvarite odziv.** Če si pogled izposodite iz drugega odgovora, lahko ustvarite vtis, da se oseba odziva na nekaj, česar sploh ni slišala. Preverite neprekinjeni posnetek.
-- **Vtisu s projekcije pripišete preveliko težo.** Odziv gledalca vam pomaga pri izbiri reza. Za sklepanje o namerah osebe v kadru potrebujete še druge dokaze.
+- **Iz odziva gledalca sklepate o namenu sogovornika.** Odziv gledalca vam pomaga pri izbiri reza. Za sklepanje o namerah osebe v kadru potrebujete še druge dokaze.
 
 ## Viri
 
-Vajo z intervjujem smo zasnovali za priročnik. Licenca priročnika ne velja za videoposnetek, na katerega vodijo povezave.
+Licenca priročnika ne velja za videoposnetek, na katerega vodijo povezave.
 
 - Avid, [Media Composer Editing Guide, 2022.x](https://resources.avid.com/SupportFiles/attach/Media_Composer_Editing_Guide_2022.x.pdf), str. 678, 681–683, 687–689 in 691.
 - Blackmagic Design, [The Editor’s Guide to DaVinci Resolve 20](https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf), 2. lekcija, str. 86–96.

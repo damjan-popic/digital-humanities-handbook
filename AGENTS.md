@@ -24,6 +24,7 @@ This repository is a bilingual, open educational publication. Treat it as both s
 ## Writing and editorial rules
 
 - Begin with a humanities research question or conceptual problem, not a product name.
+- Write both editions for readers working independently in digital humanities. Keep the method usable across institutions, courses and tools. Derive the steps from the reader’s own material. Use concrete examples only to clarify a method, and avoid invented scenarios or scripted dialogue. Keep course logistics, group assignments and submission instructions out of the handbook.
 - State learning outcomes, prerequisites, inputs, outputs, checks, failure modes and ethical or licensing limits where appropriate.
 - Separate stable concepts and methods from interface-specific instructions so pages survive software updates.
 - Use real humanities examples and never imply that computational output interprets itself.
