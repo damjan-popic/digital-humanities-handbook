@@ -10,6 +10,11 @@ workflow_categories:
     chapters:
       - chapters/texts-corpora-ocr.md
       - chapters/ai-ethics-reproducibility.md
+  audiovisual:
+    chapters:
+      - chapters/models-evidence-interpretation.md
+      - chapters/research-design.md
+      - chapters/ai-ethics-reproducibility.md
   Automation:
     chapters:
       - chapters/open-living-handbook.md
@@ -305,6 +310,7 @@ chapters:
       - case-studies/corpus-augmenter.md
   chapters/models-evidence-interpretation.md:
     workflows:
+      - workflows/audiovisual/time-an-interview-cut.md
       - workflows/scholarly-writing/turn-a-research-question-into-a-scientific-paper-plan.md
       - workflows/visualization/visualise-uncertainty-in-humanities-data.md
       - workflows/text-analysis/analyse-emotion-with-a-lexicon-and-manual-check.md

@@ -85,6 +85,7 @@
     "docs/en/workflows/ai/audit-ai-output-against-source-documents.md": "d5f0e994b7fd7622e428219c92898b4fcbbf8494bfb513c204b36331cf38239f",
     "docs/en/workflows/ai/compare-ai-output-across-prompts-models-and-runs.md": "0fb1564f6e14747a4346fffad2004be14926ff1b77c78363f3ea2f93b3d1a08b",
     "docs/en/workflows/ai/document-and-audit-a-source-grounded-ai-analysis.md": "b7b895590e2c697a8832e367fd3866a3c9c258178941254bedee86af551b941d",
+    "docs/en/workflows/audiovisual/time-an-interview-cut.md": "32ba233ab8e3ac01401915c8fb2b1556634ce2c25d7fbc80270e72a5844a6dc3",
     "docs/en/workflows/automation/automate-a-linguistic-workflow-with-a-makefile.md": "6c3911a0750b7d2cd6afdf40a468d5940626152e1326762f5ba261c383932d26",
     "docs/en/workflows/corpora/deduplicate-corpus-text-with-minhash.md": "c4714649f35a62b9c154eeeb37f675739657589cb334bd19c5f5991c4175c572",
     "docs/en/workflows/corpora/query-a-corpus-with-cqpweb.md": "00ba0d96cbf0496e207ee4583b3e5091e4f5a1d928e24afd11eceb9e2ab799cf",
@@ -103,7 +104,7 @@
     "docs/en/workflows/foundations/install-wsl-and-ubuntu-on-windows.md": "e757bc94f0d8ca557ba18e5266c72f5643a2b1bb8b4e92aefa9a3feaa98c0ecf",
     "docs/en/workflows/foundations/navigate-files-and-directories-with-bash.md": "b823ca8ccd032524c93c1773f6970055cff1c0cc34d195c25a60c641c66b1b5c",
     "docs/en/workflows/foundations/track-a-small-project-with-git.md": "dcefe3c0f38efa0e0cdd4a5e349e174fffc4d6c48a26af37aa3f3f743035012f",
-    "docs/en/workflows/index.md": "c3b0ecda8b75ac512b53b9b9e6bedc8851d342adc51bda5bf5df212f659e215b",
+    "docs/en/workflows/index.md": "380157b17c6f90fae0f6f590dd6b595e637d2b9707e2466d8debaeddfbb97313",
     "docs/en/workflows/mapping/build-a-simple-cultural-heritage-map.md": "de0b52670299c0353eb6d030f72cb9939080c3c3547388b771e521ec767438ea",
     "docs/en/workflows/mapping/georeference-and-check-a-historical-map-in-qgis.md": "f1e981dfe6e3ed5c9db0c2bbd010677b425e56e7f45223f2f1832f08339e338d",
     "docs/en/workflows/mapping/map-places-mentioned-in-a-text.md": "ba27144ac0147d8ec26cc5dfcf987b7e920cebfea16e0ce694797886f46c60e5",
@@ -171,6 +172,7 @@
     "docs/sl/workflows/ai/audit-ai-output-against-source-documents.md": "e06d9745c9cbbd773b3027cf9c3e699912e67094eb7ead62553256d86ab1630e",
     "docs/sl/workflows/ai/compare-ai-output-across-prompts-models-and-runs.md": "700b39121565b92284589c373589e5fa781a965d7f148c5fb6300ff27a00c216",
     "docs/sl/workflows/ai/document-and-audit-a-source-grounded-ai-analysis.md": "aaace3b6137d086067d131e6b64d6713ab1f226768885a23cf6085b32028281c",
+    "docs/sl/workflows/audiovisual/time-an-interview-cut.md": "c43714b8eab485f7962ab5c9630750ad57016ce0a64aeefb90d594a6eca942bc",
     "docs/sl/workflows/data-wrangling/import-and-clean-a-small-dataset-in-excel.md": "f65519c430a997ee8f8a7f74bc1c54bdb4d5fb75822e525110dccd17eb70fa84",
     "docs/sl/workflows/data-wrangling/make-repeatable-transformations-with-excel-power-query.md": "e074c3d2d8843c566c81dfa825f69eb8ecd18ea3715ce6c6f52134472fe52d64",
     "docs/sl/workflows/data-wrangling/reconcile-conflicting-metadata-without-erasing-uncertainty.md": "e006e8f9738c45100c83b33d340f5ecfb753e4fd39f2836c69bab3a3a5f62aa1",
@@ -183,7 +185,7 @@
     "docs/sl/workflows/foundations/install-wsl-and-ubuntu-on-windows.md": "74238e2cf5f4a3668ad47476797654e485711b344f1e99ada77138851d37372a",
     "docs/sl/workflows/foundations/navigate-files-and-directories-with-bash.md": "c227ef972257960c824401da14c2202bdc9c64b6ab96a3a2923ebd83778a5a32",
     "docs/sl/workflows/foundations/track-a-small-project-with-git.md": "72d84e2c690223de0de96a3909efda8e45849eab6f1010bba0034ba0fa50f6f5",
-    "docs/sl/workflows/index.md": "383a78c0c39e634105d6e303b22867c199094f2ed19831e5ebbc3d3f3ca32e93",
+    "docs/sl/workflows/index.md": "eef373c5b3deeee1ffd580317776a061a30035dbe8d7e3b894f183da174f348c",
     "docs/sl/workflows/mapping/georeference-and-check-a-historical-map-in-qgis.md": "754636dec98522ff0ec25571243f694b98b0c5294aaa356ea4e1a87c17803e9b",
     "docs/sl/workflows/mapping/map-places-mentioned-in-a-text.md": "23af9f65446e5f8170639b33cce145d48d81ec8c714429674924e52b3bb0f97e",
     "docs/sl/workflows/mapping/model-changing-place-names-and-boundaries.md": "01cace9c976d9a36d4f2c6b0f9775df86449e0fb4c810d1e9d324ea000562a1d",
@@ -214,7 +216,7 @@
     "docs/sl/workflows/text-analysis/compare-style-with-function-words.md": "44a2fda6b08288cfc80a3be01c3e211440f4b1034d2f688bcf94437d6ba87626",
     "docs/sl/workflows/text-analysis/explore-topics-with-nmf.md": "6007a15b0f396157f94261113ea694b4fd76fb31f1bc800a762920d11dafe690",
     "docs/sl/workflows/text-analysis/test-topic-model-stability-and-interpretability.md": "0ebaf40b2fb703701a54191680761c601bf2c118584870eb643b2a11128d6e4d",
-    "intertextuality.yml": "43c80ade29b50567fb7e45e787312e091a9533355197b6c77df9f8d76e68ac02",
+    "intertextuality.yml": "0ecca1428461b71f7740b960edaf827e5d5e3f8f7bf0d266498825f4198cad94",
     "scripts/build_review_manuscripts.py": "8dd545de412ed01f370edb3dfda8e0331aabc558ea74248a921e339f81dd6d43",
     "scripts/handbook_structure.py": "fe5b2bdb1041b07c3a2d27052569c6721b8cbf92b252ff0cab1e7fb343d3e7f1",
     "scripts/intertextuality.py": "c2be5aecc2f19f8064ff612ab0f7ea48d501cbc366a9b8958a3f34f8747b938e",
@@ -260,6 +262,6 @@
     "teaching-data/archival-friction/validation/expected-results.json": "0da42ace11ab95bc6493507d912c24fe69f792fa016ba72715a4655381c2a494"
   },
   "snapshot_status": "development review snapshot; not a numbered edition",
-  "source_commit": "c315e21290f223ca759876e7781413a1d166aa10",
-  "source_timestamp_utc": "2026-09-11T10:43:44Z"
+  "source_commit": "025e8e4b0941b3584e4f955368e827b726d1d1cb",
+  "source_timestamp_utc": "2026-12-23T10:39:04Z"
 }

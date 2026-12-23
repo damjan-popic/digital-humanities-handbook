@@ -1,8 +1,8 @@
 # Translation coverage
 
-- English Markdown pages: **163**
-- Slovene counterparts: **91**
-- Coverage: **55.8%**
+- English Markdown pages: **164**
+- Slovene counterparts: **92**
+- Coverage: **56.1%**
 - English pages currently using fallback in Slovene: **72**
 
 The stable chapters and learning paths must remain fully paired. The inherited workflow library is translated incrementally; untranslated pages are served from the English default edition and are not counted as Slovene translations.
