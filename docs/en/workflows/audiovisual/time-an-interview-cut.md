@@ -1,16 +1,17 @@
 ---
 title: "How do I decide when to cut away from a speaker in an interview?"
-description: "Compare two cuts in Luka Lukša’s tutorial. Then move a picture cut by twelve frames and test what viewers infer from a pause in an oral history interview."
+description: "Move the picture cut in an interview by twelve frames while keeping the sound in sync. Compare both edits with the original recording."
 category: "Audiovisual editing"
 category_id: "audiovisual"
 difficulty: "intermediate"
 time: "30–45 min"
 tags: [interview, oral-history, directing, editing, sound, audiovisual-sources]
-status: draft
-translation_status: "Machine-assisted draft awaiting language and subject review"
+translation_status: "Machine-assisted translation"
 ---
 
 # How do I decide when to cut away from a speaker in an interview?
+
+**Author** · Luka Lukša
 
 <div class="answer-meta" markdown>
 <span>Audiovisual editing</span><span>intermediate</span><span>30–45 min</span>
@@ -18,24 +19,22 @@ translation_status: "Machine-assisted draft awaiting language and subject review
 
 ## What you are trying to do
 
-A woman asks, “Ticked it all off already, or what?” When should we see the pen? If we see it first, we can anticipate the question. If we stay with the group a moment longer, the question can direct our eyes to the page.
+Make two versions of the same interview excerpt. In the second version, cut from the speaker’s face to a close-up twelve frames later. Keep the original sound and the return to the face in exactly the same place.
 
-In an oral history interview, a cut like this can change what a pause seems to mean. **Directing determines which gestures we can see. Editing determines which ones we see alongside a particular word.** In digital humanities, we can treat the edited excerpt as a quotation from an audiovisual source. Anyone with access to the original should be able to locate the passage and see what the edit leaves out.
+Compare both versions with the unedited interview. A cut can hide a gesture or associate it with a different part of the answer. When you use an interview as a source in oral history research, record the timecodes of the excerpt and identify any shots filmed separately. This lets another researcher check the edit against the recording.
 
-Make two versions of one answer. Choose the cut that makes the thought easiest to follow while preserving what the speaker actually said. Be prepared to keep the uncut take.
+## Comparing two cuts
 
-## Watch the cut with Luka Lukša
+The [video tutorial on trimming](https://youtu.be/sDaQF_UT1ZE) uses Avid Media Composer. In the two examples below, note when the picture changes in relation to the start of the question.
 
-In his [student video tutorial on Trim Mode](https://youtu.be/sDaQF_UT1ZE), **Luka Lukša** shows how he edits a scene in Avid Media Composer. Start with two short passages. The times here refer to the tutorial.
+1. [02:35 · First edit](https://youtu.be/sDaQF_UT1ZE?t=155). The cut from the classroom to a close-up of the sheet comes about a second before the question.
+2. [04:31 · Revised edit](https://youtu.be/sDaQF_UT1ZE?t=271). The classroom shot lasts longer. The cut to the close-up now falls at the start of the question.
 
-1. [02:35 · The first cut](https://youtu.be/sDaQF_UT1ZE?t=155). Watch the classroom. By the time the woman starts speaking, we have already seen the hand marking the sheet. Listen for the change Luka wants to make.
-2. [04:31 · The revised cut](https://youtu.be/sDaQF_UT1ZE?t=271). The classroom stays on screen longer. The pen appears almost as the question begins. Play both passages again. When did you first know what she was asking about?
-
-To see how Luka gets there, go back to [03:03 · Selecting tracks](https://youtu.be/sDaQF_UT1ZE?t=183). Watch which audio clips follow the picture. Later he [lets us hear the next shot while the previous picture is still on screen](https://youtu.be/sDaQF_UT1ZE?t=407). Editors call this a **J-cut**. Try listening with your eyes closed, then watching with the sound off. Where would you put the boundary each time?
+At [03:03](https://youtu.be/sDaQF_UT1ZE?t=183), check which sound and picture tracks are selected for the trim. At [06:47](https://youtu.be/sDaQF_UT1ZE?t=407), the sound of the next shot begins before the picture changes. This is a **J-cut**.
 
 ## What you need
 
-For this exercise at the Academy of Theatre, Radio, Film and Television (AGRFT) in Ljubljana, work in pairs with a camera or phone, headphones and an editor that lets you select picture and sound separately. You should be able to put a clip on a timeline and step through it one frame at a time. Use the staged lines below or material cleared for the exercise. Keep the original recording intact. Agree separately on who may see the rushes and the finished edit.
+For the AGRFT exercise, work in pairs. You need a camera or phone, headphones and an editor that lets you select picture and sound separately. You should be able to put a clip on a timeline and step through it one frame at a time. Use the staged lines below or material cleared for the exercise. Keep the original recording intact. Agree separately on who may see the rushes and the finished edit.
 
 ## Workflow
 
@@ -75,19 +74,19 @@ Whichever method you use, loop the pause with a little speech on either side. Ch
 
 Show one version to a classmate who has not seen the take. Ask **“What ended that evening?”** and **“What did you notice during the pause?”** Write down the answer before showing the second version. Have another pair reverse the order. Compare their accounts with the complete answer and the visible gesture in the original.
 
-“The speaker looks down” is an observation. “The speaker regrets leaving the stage” is a reading. Which detail encouraged that reading? If both cuts suggest the company disbanded, try staying on the face for the whole answer. The interview only places the final performance **in this theatre**.
+Distinguish what viewers saw from what they inferred. A downward glance is visible in the recording. The reason for it may be unclear. The phrase “in this theatre” limits the statement to one venue. If viewers understood it as the company’s last performance anywhere, screen the uncut answer for comparison.
 
 ## Which trim do I need?
 
 - **Roll** moves the boundary between two shots while keeping their combined duration fixed. In Media Composer, enter Trim Mode and select both rollers at the V1 cut. In DaVinci Resolve, use Trim Edit Mode and drag the centre of the video cut. If linked selection also picks up sound, temporarily disable it and restore it afterwards.
-- **Slip** keeps both cuts in place and changes which part of the source plays between them. Compare [the dog jumping immediately at 06:08](https://youtu.be/sDaQF_UT1ZE?t=368) with [the original wait at 06:15](https://youtu.be/sDaQF_UT1ZE?t=375). The four frames in [Luka’s trim display at 05:43](https://youtu.be/sDaQF_UT1ZE?t=343) show the previous shot’s end, the selected shot’s start and end, and the next shot’s start.
-- **Ripple** shifts later material on affected tracks. **Overwrite** replaces material at an existing position. [Luka compares them at 01:21](https://youtu.be/sDaQF_UT1ZE?t=81). After either operation, check what happened to the next line of dialogue.
+- **Slip** keeps both cuts in place and changes which part of the source plays between them. Compare [the dog jumping immediately at 06:08](https://youtu.be/sDaQF_UT1ZE?t=368) with [the original wait at 06:15](https://youtu.be/sDaQF_UT1ZE?t=375). The four frames in [the trim display at 05:43](https://youtu.be/sDaQF_UT1ZE?t=343) show the previous shot’s end, the selected shot’s start and end, and the next shot’s start.
+- **Ripple** shifts later material on affected tracks. **Overwrite** replaces material at an existing position. [Compare both operations at 01:21](https://youtu.be/sDaQF_UT1ZE?t=81). After either operation, check what happened to the next line of dialogue.
 
 ## Output
 
 Hand in two captioned excerpts, the marked transcript and a short edit log. Identify the source files, source timecodes, frame rate, software version, tracks changed and permitted audience. Include a decision another editor can check.
 
-> Example log · B, 25 fps. V1 cut moved from 04:00 to 04:12. A1 unchanged. I kept B so the viewer can see the speaker look down. The close-up was filmed afterwards. What caught the speaker’s eye remains an open question.
+> Example log · B, 25 fps. V1 cut moved from 04:00 to 04:12. A1 unchanged. I kept B so the viewer can see the speaker look down. The close-up was filmed afterwards. The recording does not show what the speaker was looking at.
 
 ## Check yourself
 
@@ -101,12 +100,12 @@ Hand in two captioned excerpts, the marked transcript and a short edit log. Iden
 - **Manufacturing a reaction.** A glance borrowed from a different answer can make the speaker seem to respond to something they never heard. Return to the continuous take.
 - **Treating a classroom impression as a finding.** A viewer’s response helps you revise the cut. A claim about the speaker’s intentions needs independent evidence.
 
-## Sources and credit
+## Sources
 
-Luka Lukša created the linked video. The interview and the two versions above are a separate teaching exercise. The handbook licence covers the handbook text. Separate terms apply to the linked video.
+The interview exercise was developed for the handbook. The handbook licence does not extend to the linked video.
 
 - Avid, [Media Composer Editing Guide, 2022.x](https://resources.avid.com/SupportFiles/attach/Media_Composer_Editing_Guide_2022.x.pdf), pp. 678, 681–683, 687–689 and 691.
 - Blackmagic Design, [The Editor’s Guide to DaVinci Resolve 20](https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf), lesson 2, pp. 86–96.
 - Oral History Association, [Oral History Best Practices](https://oralhistory.org/best-practices/), especially “Preservation” and “Access & Use”.
 
-*Machine-assisted draft for language and subject review.*
+*The translation was prepared with AI assistance.*
